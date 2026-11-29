@@ -1,0 +1,26 @@
+THÀNH VIÊN NHÓM ZALO
+Phiên bản 0.1.0 cho Chrome và Microsoft Edge trên máy tính
+
+Cài đặt
+1. Giải nén gói ZIP và giữ nguyên thư mục zalo-thanh-vien.
+2. Mở chrome://extensions trên Chrome hoặc edge://extensions trên Edge.
+3. Bật Chế độ nhà phát triển (Developer mode).
+4. Chọn Tải tiện ích đã giải nén (Load unpacked), trỏ tới thư mục
+   zalo-thanh-vien chứa manifest.json.
+
+Sử dụng
+1. Đăng nhập bằng tài khoản của bạn tại https://chat.zalo.me/.
+2. Mở nhóm bạn muốn xem, vào Thông tin hội thoại → Thành viên nhóm.
+   Nhấn vào dòng có số lượng thành viên để mở danh sách đầy đủ của Zalo.
+3. Bấm biểu tượng Thành viên nhóm Zalo trong thanh tiện ích.
+4. Gõ tên có dấu hoặc không dấu. Bấm Nhắn tin cạnh đúng người.
+   Khi Zalo mở hồ sơ, bấm Nhắn tin trong hồ sơ nếu nút đó hiển thị.
+   Bạn soạn và gửi tin nhắn trong Zalo.
+
+Tiện ích đối chiếu số lượng nếu Zalo hiển thị tổng số. Danh sách phụ thuộc
+vào quyền xem của tài khoản và nút Nhắn tin phụ thuộc vào cài đặt của Zalo.
+Dữ liệu chỉ được xử lý trong tab đang mở. Tiện ích chỉ truy cập tab Zalo
+khi bạn bấm biểu tượng trên thanh công cụ.
+
+Bản thử nghiệm đã được kiểm tra trên Chromium với danh sách mô phỏng.
+Sau khi Zalo đổi giao diện, các nút và phần đọc danh sách có thể cần cập nhật.
